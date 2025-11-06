@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Workout Detail</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>FlexFit</h1>
+  </header>
+
+  <main>
+    <section class="card" aria-labelledby="workoutName">
+      <h2 id="workoutName">Workout</h2>
+      <p id="workoutDesc"></p>
+      <div class="notes" aria-label="Safety notes">
+        <strong>Notes:</strong>
+        <ul>
+          <li>Warm up before starting any workout.</li>
+          <li>Maintain proper form to avoid injuries.</li>
+          <li>Stop immediately if you experience sharp pain or dizziness.</li>
+          <li>Consult a professional if you have medical conditions.</li>
+        </ul>
+      </div>
+
+      <div class="cta" style="margin-top:12px;">
+        <button id="startBtn" aria-label="Start workout">Start Workout</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
